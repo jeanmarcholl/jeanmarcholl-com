@@ -1,0 +1,8 @@
+<svg width="168" height="76" viewBox="12 16 168 76" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- JMH grand, serifs, serré -->
+  <text x="14" y="62" font-family="Georgia, 'Times New Roman', serif" font-size="56" fill="#1C1C1E" font-weight="normal" letter-spacing="-1">JMH</text>
+  <!-- Filet or -->
+  <line x1="14" y1="71" x2="172" y2="71" stroke="#C9A84C" stroke-width="1.5"/>
+  <!-- CONSEIL espacé -->
+  <text x="14" y="88" font-family="Georgia, serif" font-size="11" letter-spacing="6.5" fill="#5A5548">CONSEIL</text>
+</svg>

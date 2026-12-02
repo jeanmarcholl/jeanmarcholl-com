@@ -12,20 +12,56 @@
       {
         "source": "**/*.@(jpg|jpeg|png|webp|svg|ico)",
         "headers": [
-          { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=2592000"
+          }
         ]
       },
       {
         "source": "**/*.css",
         "headers": [
-          { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=31536000, immutable"
+          }
         ]
       },
       {
         "source": "**/*.html",
         "headers": [
-          { "key": "Cache-Control", "value": "public, max-age=3600, must-revalidate" }
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=3600, must-revalidate"
+          }
         ]
+      }
+    ],
+    "redirects": [
+      {
+        "source": "/coaching-ia",
+        "destination": "/coaching",
+        "type": 301
+      },
+      {
+        "source": "/consulting-ia",
+        "destination": "/conseil",
+        "type": 301
+      },
+      {
+        "source": "/ai-shift",
+        "destination": "/conseil",
+        "type": 301
+      },
+      {
+        "source": "/my-agent",
+        "destination": "/coaching",
+        "type": 301
+      },
+      {
+        "source": "/augmented-coach",
+        "destination": "/formation",
+        "type": 301
       }
     ]
   }
